@@ -4,13 +4,13 @@
 > Track: **Retail & Replenishment**. Answers locked 2026-10-12.
 
 ## Q1 — Completion evidence
-The ONE demo: Pintu opens the app, clicks **"Run replenishment analysis"**, watches the InfiniSynapse agent's progress stream in, and gets a ranked reorder list — each SKU with stockout date, revenue-at-risk, suggested order quantity, and the data-backed reason. A reviewer can run the same flow in under 2 minutes with zero setup beyond the deployed URL.
+The ONE demo: the maintainer opens the app, clicks **"Run replenishment analysis"**, watches the InfiniSynapse agent's progress stream in, and gets a ranked reorder list — each SKU with stockout date, revenue-at-risk, suggested order quantity, and the data-backed reason. A reviewer can run the same flow in under 2 minutes with zero setup beyond the deployed URL.
 
 ## Q2 — Stack and layout
 - **App:** Next.js 16 (App Router) + React 19 + TypeScript + Tailwind v4 — single repo `~/workspace/stockout-sentinel/`.
 - **Data:** PostgreSQL (Render free tier for the demo; local Postgres for dev).
 - **Analysis engine:** InfiniSynapse Server API via SSE — the app is a thin BFF; the agent does the analysis.
-- **Why:** matches Pintu's current stack, deploys free, and the hackathon requires InfiniSynapse as the data engine.
+- **Why:** matches the maintainer's current stack, deploys free, and the hackathon requires InfiniSynapse as the data engine.
 
 ## Q3 — Data and migration
 - Synthetic retail dataset, **clearly labeled synthetic** (allowed by the rules): 60 SKUs, 12 weeks of daily sales, on-hand inventory, supplier lead times, unit costs/prices.
@@ -42,7 +42,7 @@ Store manager opens the Replenishment Desk, sees current inventory health at a g
 - User accounts, auth, multi-tenant stores. Single demo store.
 - Real purchase orders / supplier integrations — the output is a *recommendation list*, not an order placement.
 - Mobile app. Mobile-responsive web only.
-- Luma registration (Pintu's step), final submission (details not published yet — handled when the organizer opens it).
+- Luma registration (the maintainer's step), final submission (details not published yet — handled when the organizer opens it).
 - Hindi/other locales — English only.
 
 ## Q9 — How does the app stay honest about "AI did the analysis"?

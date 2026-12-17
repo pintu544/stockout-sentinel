@@ -34,7 +34,7 @@ The browser never touches InfiniSynapse or Postgres directly. The BFF holds the 
 - `GET /api/export.csv?taskId=` → CSV of the reorder list.
 
 ## Key decisions
-- **Next.js BFF over separate backend:** one deploy, API key stays server-side, matches Pintu's stack. Rejected: standalone Express (extra deploy, no benefit).
+- **Next.js BFF over separate backend:** one deploy, API key stays server-side, matches the maintainer's stack. Rejected: standalone Express (extra deploy, no benefit).
 - **InfiniSynapse does the math, not us:** the hackathon judges the InfiniSynapse integration; our SQL only serves the dashboard. The agent's analysis is the product.
 - **Structured JSON contract in the prompt:** the task prompt instructs the agent to finish with a fenced JSON block in a fixed schema; BFF parses it, falls back to showing the raw transcript if parsing fails.
 - **Render Postgres free tier:** zero cost, enough for 60 SKUs × 84 days. Rejected: Supabase (heavier than needed), local-only (judges need a live URL).
